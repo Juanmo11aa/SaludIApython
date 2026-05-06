@@ -1,0 +1,34 @@
+<div class="card" style="max-width: 800px; margin: 0 auto;">
+    <h3 style="margin-bottom: 20px;">Evaluación de Riesgo</h3>
+    
+    <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 20px;">
+        <div class="form-group" style="grid-column: span 2;">
+            <label>Nombre completo</label>
+            <input type="text" id="nombre" class="modern-input" placeholder="Ej. Juan Pérez">
+        </div>
+
+        <div class="form-group">
+            <label>Edad (años)</label>
+            <input type="number" id="edad" class="modern-input" placeholder="45">
+        </div>
+
+        <div class="form-group">
+            <label>Presión arterial (mmHg)</label>
+            <input type="number" id="presion" class="modern-input" placeholder="120">
+        </div>
+
+        <div class="form-group">
+            <label>Peso (kg)</label>
+            <input type="number" id="peso" class="modern-input" placeholder="70">
+        </div>
+
+        <div class="form-group">
+            <label>Altura (m)</label>
+            <input type="number" id="altura" step="0.01" class="modern-input" placeholder="1.75">
+        </div>
+    </div>
+
+    <button onclick="app.ejecutarIA()" class="btn-primary" style="margin-top: 30px;">
+        ⚡ Evaluar con IA
+    </button>
+</div>
